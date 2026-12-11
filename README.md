@@ -1,4 +1,4 @@
-# Terraform Azure Backup with Alerts and Tiers
+# Azure Backup System
 
 An Azure backup system deployed with Terraform. It stores business files in geo-redundant storage, keeps version history, moves aging data to cheaper tiers automatically, emails a daily confirmation, and alerts the owner if backups stop arriving.
 
